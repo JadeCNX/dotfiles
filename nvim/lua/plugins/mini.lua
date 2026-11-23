@@ -19,8 +19,6 @@ return {
       require("mini.bracketed").setup()
     end,
   },
-  { "nvim-mini/mini.indentscope", enabled = false },
-  { "nvim-mini/mini.surround", enabled = false },
   {
     "nvim-mini/mini.bufremove",
     keys = {
