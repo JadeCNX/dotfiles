@@ -65,10 +65,10 @@ return {
           desc = "Git Diff",
           mode = { "n", "v" },
         },
-        { "<leader>go", "<cmd>Telescope git_status<cr>", desc = "Open changed file" },
-        { "<leader>gB", "<cmd>Telescope git_branches<cr>", desc = "Checkout branch" },
-        { "<leader>gc", "<cmd>Telescope git_commits<cr>", desc = "Checkout commit" },
-        { "<leader>gC", "<cmd>Telescope git_bcommits<cr>", desc = "Checkout commit(for current file)" },
+        { "<leader>go", function() Snacks.picker.git_status() end, desc = "Open changed file" },
+        { "<leader>gB", function() Snacks.picker.git_branches() end, desc = "Checkout branch" },
+        { "<leader>gc", function() Snacks.picker.git_log() end, desc = "Checkout commit" },
+        { "<leader>gC", function() Snacks.picker.git_log_file() end, desc = "Checkout commit(for current file)" },
 
         { "ih", "<cmd><C-U>Gitsigns select_hunk<CR>", desc = "Select hunk", mode = { "o", "x" } },
       }
