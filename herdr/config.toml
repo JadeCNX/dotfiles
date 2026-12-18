@@ -12,6 +12,8 @@ switch_tab = "prefix+1..9"
 switch_workspace = "prefix+shift+1..9"
 focus_agent = "alt+1..9"
 clear_pane = "prefix+ctrl+l"
+goto = "prefix+s"
+settings = "prefix+g"
 
 [ui]
 status_indicators = "symbols"

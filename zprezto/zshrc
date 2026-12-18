@@ -17,3 +17,5 @@ test -e "${HOME}/.zshrc.local" && source "${HOME}/.zshrc.local"
 test -e "${HOME}/.cargo/env" && source "$HOME/.cargo/env"
 
 [ -f ~/.fzf.zsh ] && source ~/.fzf.zsh
+
+test -e "${HOME}/.dotfiles/herdr/tab-name.zsh" && source "${HOME}/.dotfiles/herdr/tab-name.zsh"
