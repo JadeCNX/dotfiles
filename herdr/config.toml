@@ -1,7 +1,7 @@
 onboarding = false
 
 [theme]
-auto_switch = false
+auto_switch = true
 name = "rose-pine"
 dark_name = "rose-pine"
 light_name = "rose-pine-dawn"
@@ -14,14 +14,21 @@ focus_agent = "alt+1..9"
 clear_pane = "prefix+ctrl+l"
 goto = "prefix+s"
 settings = "prefix+g"
+navigate_workspace_up = "k"
+navigate_workspace_down = "j"
+navigate_pane_left = "H"
+navigate_pane_down = "J"
+navigate_pane_up = "K"
+navigate_pane_right = "L"
 
 [ui]
 status_indicators = "symbols"
 prompt_new_tab_name = false
 pane_gaps = false
+accent = "magenta"
 
 [ui.toast]
-delivery = "system"
+delivery = "herdr"
 
 # ctrl+h/j/k/l: move between panes, shared with nvim splits (see navigate.sh)
 [[keys.command]]
