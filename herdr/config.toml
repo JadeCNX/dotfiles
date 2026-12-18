@@ -1,0 +1,43 @@
+onboarding = false
+
+[theme]
+auto_switch = false
+name = "rose-pine"
+dark_name = "rose-pine"
+light_name = "rose-pine-dawn"
+
+[keys]
+prefix = "ctrl+space"
+switch_tab = "prefix+1..9"
+switch_workspace = "prefix+shift+1..9"
+focus_agent = "alt+1..9"
+clear_pane = "prefix+ctrl+l"
+
+[ui]
+status_indicators = "symbols"
+prompt_new_tab_name = false
+pane_gaps = false
+
+[ui.toast]
+delivery = "system"
+
+# ctrl+h/j/k/l: move between panes, shared with nvim splits (see navigate.sh)
+[[keys.command]]
+key = "ctrl+h"
+type = "shell"
+command = "~/.config/herdr/navigate.sh left ctrl+h"
+
+[[keys.command]]
+key = "ctrl+j"
+type = "shell"
+command = "~/.config/herdr/navigate.sh down ctrl+j"
+
+[[keys.command]]
+key = "ctrl+k"
+type = "shell"
+command = "~/.config/herdr/navigate.sh up ctrl+k"
+
+[[keys.command]]
+key = "ctrl+l"
+type = "shell"
+command = "~/.config/herdr/navigate.sh right ctrl+l"
